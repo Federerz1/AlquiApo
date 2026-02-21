@@ -1,13 +1,13 @@
 # Repositorio del proyecto AlquiApo (WIP)
 
-Descripción general
+### Descripción general
 
 ---
 
 Una plataforma web dedicada exclusivamente a centralizar la oferta de alquileres (temporales y permanentes) en la ciudad de Apóstoles, Misiones. El objetivo es facilitar a los estudiantes de la UNaM, trabajadores y turistas la búsqueda de vivienda en la "Capital Nacional de la Yerba Mate".
 
 
-Funcionalidades planeadas
+### Funcionalidades planeadas
 
 ---
 
@@ -17,14 +17,14 @@ Funcionalidades planeadas
 * **Galería de fotos**: visualización rápida de los ambientes.
 
 
-Stack (tecnologías)
+### Stack (tecnologías)
 
 ---
 
 Por el momento en discusión...
 
 
-Estado actual del proyecto
+### Estado actual del proyecto
 
 ---
 
